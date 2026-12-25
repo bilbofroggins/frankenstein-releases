@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.12</title>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
+      <title>0.1.13</title>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- On the Mac, a wave of color now runs through the Frankenstein title while songs, books or podcast episodes download. Point at the title to see how many.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.12/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="CkXg2u9qXLUF/oPuP9qM81LUdSTDZ3eIhTQIKGOSTf378tUNnK8illfp9H6SRvSbIA3AeOlKlCfCKTUfT1tHDA==" length="6392731"></enclosure>
+      <description sparkle:format="plain-text">- On the Mac, the wave of color in the Frankenstein title now also runs while the server gets songs on its own, such as the top 25 of For You and Popular. Update both the server and the Mac app to see it.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.13/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="zywSAu0WeP/+ByNMcEa7j6JtKjHC65qYeZrtS2Yi/5d+jCIAtnzndAqkXz8nw9vdL93DogI7I8KWkGivqhe5Bw==" length="6403393"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kGqFouOTrIch0mFPKnPX5OUlae2knsQDiS4Q8LKHK5CDdko1p+DHfcxMKSHnIkiiqBr1WM0UybASCOAVmtLNAA==
-length: 1402
+edSignature: AqH78tlMhKef8uEBA35DSmf1GNR4VM8/E/WcrjLZxNuBEOR+H5jj1iF6JHre9+BzIYuYXyXD0USGoJV6RYcWAg==
+length: 1452
 -->
