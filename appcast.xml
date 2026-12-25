@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:fm="https://github.com/bilbofroggins/frankenstein-releases" version="2.0">
+  <channel>
+    <title>Frankenstein</title>
+    <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
+    <item>
+      <title>0.1.10</title>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <fm:minimumServer>0.1.0</fm:minimumServer>
+      <description sparkle:format="plain-text">- The top 25 songs of For You and Popular now start downloading as soon as you get a new list. Before, the server only checked once an hour, so in a new list you could have to wait for songs further down.
+- The server and the apps now get updates separately, so their version numbers can differ. There is still one Update button, which installs whatever is new.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.10/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="0psBu3Y2R0PbWgYKOlHbBlUd3PmLdaFl/pBLlhVft6qFfH+QgW44RWe9OY954D+Ukx+b4aOe2DKxc5mWP5w2Dw==" length="6363434"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 0KoAOlkO4P5ShGmtug/I4OfTKnOg9WZlfrX0POsQKqPkVDjZ5HJTEVUmSTodlyPdhlK51vlyxT64NNi+sHFDCA==
+length: 1609
+-->
