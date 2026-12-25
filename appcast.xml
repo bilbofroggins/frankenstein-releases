@@ -5,17 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.10</title>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+      <title>0.1.12</title>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- The top 25 songs of For You and Popular now start downloading as soon as you get a new list. Before, the server only checked once an hour, so in a new list you could have to wait for songs further down.
-- The server and the apps now get updates separately, so their version numbers can differ. There is still one Update button, which installs whatever is new.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.10/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="0psBu3Y2R0PbWgYKOlHbBlUd3PmLdaFl/pBLlhVft6qFfH+QgW44RWe9OY954D+Ukx+b4aOe2DKxc5mWP5w2Dw==" length="6363434"></enclosure>
+      <description sparkle:format="plain-text">- On the Mac, a wave of color now runs through the Frankenstein title while songs, books or podcast episodes download. Point at the title to see how many.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.12/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="CkXg2u9qXLUF/oPuP9qM81LUdSTDZ3eIhTQIKGOSTf378tUNnK8illfp9H6SRvSbIA3AeOlKlCfCKTUfT1tHDA==" length="6392731"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0KoAOlkO4P5ShGmtug/I4OfTKnOg9WZlfrX0POsQKqPkVDjZ5HJTEVUmSTodlyPdhlK51vlyxT64NNi+sHFDCA==
-length: 1609
+edSignature: kGqFouOTrIch0mFPKnPX5OUlae2knsQDiS4Q8LKHK5CDdko1p+DHfcxMKSHnIkiiqBr1WM0UybASCOAVmtLNAA==
+length: 1402
 -->
