@@ -44,7 +44,7 @@ It shows a summary and asks before it installs anything. Run setup again at any 
 
 ## 2. Install the apps
 
-- **Mac** (macOS 26 or later): download [FrankensteinMusic.zip](https://github.com/bilbofroggins/frankenstein-releases/releases/latest/download/FrankensteinMusic.zip), unzip it and move the app to Applications.
+- **Mac** (macOS 26 or later): download [FrankensteinMusic.zip](https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.10/FrankensteinMusic.zip), unzip it and move the app to Applications.
 - **iPhone** (iOS 26 or later): through TestFlight, by invitation.
 
 ## 3. Connect
