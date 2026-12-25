@@ -61,7 +61,7 @@ With another proxy, use a trusted certificate, forward every path, keep the `Aut
 
 ## Updates
 
-The Mac app shows new versions under **About Frankenstein** and **Check for Updates…**, the iPhone app under **Settings → About**. **Update** asks once, then updates the server's own updater, the server and the Mac app, in that order. Music stops on every device while the server restarts. The server backs up its database first, and goes back by itself if the new version doesn't start. iPhone updates come from TestFlight.
+The Mac app shows new versions under **About Frankenstein** and **Check for Updates…**, the iPhone app under **Settings → About**. The server and the apps get new versions separately, so their numbers can differ. **Update** asks once, then installs what is new: the server's own updater and the server first, then the Mac app. Music stops on every device while the server restarts. The server backs up its database first, and goes back by itself if the new version doesn't start. iPhone updates come from TestFlight.
 
 **The owner Mac** can update the server and decides which other devices can. Setup on a Mac makes that Mac the owner. Otherwise, connect the Mac app to the server, open **Settings → Server Updates**, choose **Make This Mac the Owner…** and run the command it shows in the server's folder.
 
