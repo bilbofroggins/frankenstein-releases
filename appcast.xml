@@ -5,19 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.14</title>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
+      <title>0.1.15</title>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.1.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- The next song now downloads while the current one plays, once that one has fully loaded, so it starts right away on a slow connection.
-- The quality menu shows your connection speed and whether each quality is fast enough, tight or too slow for the song. A dot next to the format warns when the chosen one is tight (orange) or too slow (red).
-- Covers in Find Books no longer leave a file behind for every result, and old temporary files are deleted at launch.
-- On the Mac, play buttons show whether a song is ready: the skin's main color plays at once, another color means it isn't downloaded, and the title's wave means it's being downloaded. The title's wave no longer misses a song that downloads quickly. Update both the server and the Mac app.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.14/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="YaXBtgyhg4gKl9lXCU5CXJYFwrNyK3ypNZQK2uEVI3gVZPQ+XP4j8TfWQRfoPBP8pd+81UDkmzDUBY5WQaRZBA==" length="6453859"></enclosure>
+      <description sparkle:format="plain-text">- For You can use ListenBrainz: connect a free account in Settings → ListenBrainz and For You starts with songs it recommends from what you play. Every library song counts as one listen to get it going. Songs you skip in their first 30 seconds stay out of For You.
+- The quality menu shows a green, orange or red dot by each quality instead of words.
+- Songs you only played are deleted after 3 days without plays instead of a week.
+- Update both the server and the apps.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.15/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="KYkYZfudWFoklzHuSSo/jcy4QGrQ4VpiPCpSSvyTEp5KpILzgPRZQAVnqW+sg3Wtoy0el9iKmqVhQOP9iMB/DQ==" length="6549812"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JjSfyL6cLAh0/dH1JE/kE/jHm6ZCAZUtgUr077Wzd4+UpdsJ3jr4eV/KkP/vIOyLvcewa21mYezlTcmwCd9jDw==
-length: 2000
+edSignature: sSVG4oMkMr0pDqMbtSYehzRVycz81wdASm4DXBlZOuWVn5L4vV+OuY0BSs6cPCt101tIVOjwTkQvJxNFUMzYCQ==
+length: 1721
 -->
