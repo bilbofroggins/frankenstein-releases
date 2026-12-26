@@ -5,16 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.13</title>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+      <title>0.1.14</title>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- On the Mac, the wave of color in the Frankenstein title now also runs while the server gets songs on its own, such as the top 25 of For You and Popular. Update both the server and the Mac app to see it.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.13/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="zywSAu0WeP/+ByNMcEa7j6JtKjHC65qYeZrtS2Yi/5d+jCIAtnzndAqkXz8nw9vdL93DogI7I8KWkGivqhe5Bw==" length="6403393"></enclosure>
+      <description sparkle:format="plain-text">- The next song now downloads while the current one plays, once that one has fully loaded, so it starts right away on a slow connection.
+- The quality menu shows your connection speed and whether each quality is fast enough, tight or too slow for the song. A dot next to the format warns when the chosen one is tight (orange) or too slow (red).
+- Covers in Find Books no longer leave a file behind for every result, and old temporary files are deleted at launch.
+- On the Mac, play buttons show whether a song is ready: the skin's main color plays at once, another color means it isn't downloaded, and the title's wave means it's being downloaded. The title's wave no longer misses a song that downloads quickly. Update both the server and the Mac app.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.14/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="YaXBtgyhg4gKl9lXCU5CXJYFwrNyK3ypNZQK2uEVI3gVZPQ+XP4j8TfWQRfoPBP8pd+81UDkmzDUBY5WQaRZBA==" length="6453859"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AqH78tlMhKef8uEBA35DSmf1GNR4VM8/E/WcrjLZxNuBEOR+H5jj1iF6JHre9+BzIYuYXyXD0USGoJV6RYcWAg==
-length: 1452
+edSignature: JjSfyL6cLAh0/dH1JE/kE/jHm6ZCAZUtgUr077Wzd4+UpdsJ3jr4eV/KkP/vIOyLvcewa21mYezlTcmwCd9jDw==
+length: 2000
 -->
