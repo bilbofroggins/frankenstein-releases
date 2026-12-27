@@ -5,16 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.17</title>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+      <title>0.1.18</title>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- A new icon: the same monster with bolt headphones, now older, with a flat-top haircut, a stitched scar and neck bolts.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.17/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="RWv6issSjiAlw7uoRS3hO9wyBZWrx6uy7Db/eKf90Gs0FU8uIrWZ9ikA5a/LTf1vJ0zXiig6MHmqwB2RGzYRDA==" length="6553471"></enclosure>
+      <description sparkle:format="plain-text">- On the Mac, the search field in the toolbar searches the page you're on: your books in Books, your podcasts in Podcasts, and songs everywhere else. In Books and Podcasts, press Return to also search Audible or Apple's podcast directory; the ones you already have are ranked among the results. Find Books and the sidebar's Search are gone, and books you're getting are under Downloads on the Books page.
+- On the Mac, ⌘F moves to the search field.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.18/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="sfK1W7he3xoLJdd/yCCSBBIyF4HoQVrO1j+WvUFJqCS2041XF2J5cnMbo1+Vf2eHP5lPXuysjnPcjgLJdSubAg==" length="6595629"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: H4r3ni8PxlSjeVPC2zccrG+zhOp10I1ToFHW9t/RFa7Cqe/IuDVRHW0NRRG/INAqnLwKGkkP0XbucRV2xFfADA==
-length: 1368
+edSignature: YyiYO3gGvzCotYSO/M1QeGfaGqlJcf4HTdc+52iajDJh9S9eZm3MWObxwui813heSKtRtHoOGmiYFhjBeicyCw==
+length: 1698
 -->
