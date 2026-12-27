@@ -5,19 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.15</title>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>0.1.15</sparkle:shortVersionString>
+      <title>0.1.17</title>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- For You can use ListenBrainz: connect a free account in Settings → ListenBrainz and For You starts with songs it recommends from what you play. Every library song counts as one listen to get it going. Songs you skip in their first 30 seconds stay out of For You.
-- The quality menu shows a green, orange or red dot by each quality instead of words.
-- Songs you only played are deleted after 3 days without plays instead of a week.
-- Update both the server and the apps.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.15/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="KYkYZfudWFoklzHuSSo/jcy4QGrQ4VpiPCpSSvyTEp5KpILzgPRZQAVnqW+sg3Wtoy0el9iKmqVhQOP9iMB/DQ==" length="6549812"></enclosure>
+      <description sparkle:format="plain-text">- A new icon: the same monster with bolt headphones, now older, with a flat-top haircut, a stitched scar and neck bolts.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.17/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="RWv6issSjiAlw7uoRS3hO9wyBZWrx6uy7Db/eKf90Gs0FU8uIrWZ9ikA5a/LTf1vJ0zXiig6MHmqwB2RGzYRDA==" length="6553471"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sSVG4oMkMr0pDqMbtSYehzRVycz81wdASm4DXBlZOuWVn5L4vV+OuY0BSs6cPCt101tIVOjwTkQvJxNFUMzYCQ==
-length: 1721
+edSignature: H4r3ni8PxlSjeVPC2zccrG+zhOp10I1ToFHW9t/RFa7Cqe/IuDVRHW0NRRG/INAqnLwKGkkP0XbucRV2xFfADA==
+length: 1368
 -->
