@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.18</title>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
+      <title>0.1.19</title>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- On the Mac, the search field in the toolbar searches the page you're on: your books in Books, your podcasts in Podcasts, and songs everywhere else. In Books and Podcasts, press Return to also search Audible or Apple's podcast directory; the ones you already have are ranked among the results. Find Books and the sidebar's Search are gone, and books you're getting are under Downloads on the Books page.
-- On the Mac, ⌘F moves to the search field.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.18/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="sfK1W7he3xoLJdd/yCCSBBIyF4HoQVrO1j+WvUFJqCS2041XF2J5cnMbo1+Vf2eHP5lPXuysjnPcjgLJdSubAg==" length="6595629"></enclosure>
+      <description sparkle:format="plain-text">- On the Mac, songs in Popular, For You, search and artist pages now play as they do in All Tracks: double-click one to play it. The play button on every row is gone, so the only speaker you see is on the song you're playing or waiting for.
+- A wave of color moves through the speaker while the song you picked loads or downloads. Other songs being downloaded have waves in the same colors.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.19/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="4usgTb0sUnHt1WJ47GJSu6QD4UbEZJPQPGwpQxQGQBRhJomAlSstPoOdoK/UIpjpjG33dTYioqFc3/MytRPpBw==" length="6593454"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YyiYO3gGvzCotYSO/M1QeGfaGqlJcf4HTdc+52iajDJh9S9eZm3MWObxwui813heSKtRtHoOGmiYFhjBeicyCw==
-length: 1698
+edSignature: JOHcM4BVSnGZaHTOHQdjjGFlgoKkceWL7PiSqEZC9y4ES6w2k6Y6YWO7sio7dZgYv/xuQipeK9xcBpgJDOFKAg==
+length: 1638
 -->
