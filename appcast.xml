@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.23</title>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>0.1.23</sparkle:shortVersionString>
+      <title>0.1.24</title>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.1.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- Allow renaming of books</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.23/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="1BpZdXhpdbP6ATECCbTWQfYimaxU+ra/RcZ+XYbH+f8oinCJ63KwQRMP8ueftEf1SX/D3jS1Yv1a5ElKB5rWBw==" length="6804598"></enclosure>
+      <description sparkle:format="plain-text">- iPhone: more space between the buttons on a book's page, so it's easier to tap the right one.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.24/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="ODbmEk783BFM4rGELwg0dmmlKCCtEO8pWWkLxfXcvHodtmtSJdn33oj0P6kak/3jJA6XzzIvkmAEGZXQhQAUCw==" length="6804623"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BISUoJtiXciz9Z29RYOe0fLM+adPNSCseQXbT96d5i0K+opagM0Nj75F+J8F+6RT2oDMH1HhnumW9dBAOkcQBg==
-length: 1273
+edSignature: 6AxhBFBa9jKk1YfZhKVbgyXV3Gx6DlwDrC2gv2pEYwRo7m652/gd5HNe/Ooe/WkgxGPryYt7f60d9SwMsCH+AA==
+length: 1343
 -->
