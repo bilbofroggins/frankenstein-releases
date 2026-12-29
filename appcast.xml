@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.22</title>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
+      <title>0.1.23</title>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.1.23</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- Some M4B and M4A audiobooks that were refused with "The backend can't play that kind of file, or it's damaged" can now be added. They're fragmented: the audio is stored in small pieces. The server repacks them first, without losing any quality, so they also start quickly away from home.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.22/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="kPv3wwJoTETjieI4Zr2s5u9oumth0Qc1GHBZaUYeyzV/4dVEV/FIHZUnbFON8iN17Qx/ij5opLmfDPsvw5/iCw==" length="6690722"></enclosure>
+      <description sparkle:format="plain-text">- Allow renaming of books</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.23/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="1BpZdXhpdbP6ATECCbTWQfYimaxU+ra/RcZ+XYbH+f8oinCJ63KwQRMP8ueftEf1SX/D3jS1Yv1a5ElKB5rWBw==" length="6804598"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RlH7DS1XTy86MlHQTMay9FCrqLKrXgdEvU0UYS7DmqNK73dhKRic2kSa/BgULfl7mb1Cs93eYMTlIwC8gXMBDw==
-length: 1537
+edSignature: BISUoJtiXciz9Z29RYOe0fLM+adPNSCseQXbT96d5i0K+opagM0Nj75F+J8F+6RT2oDMH1HhnumW9dBAOkcQBg==
+length: 1273
 -->
