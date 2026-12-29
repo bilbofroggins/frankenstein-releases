@@ -5,17 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.19</title>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
+      <title>0.1.20</title>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- On the Mac, songs in Popular, For You, search and artist pages now play as they do in All Tracks: double-click one to play it. The play button on every row is gone, so the only speaker you see is on the song you're playing or waiting for.
-- A wave of color moves through the speaker while the song you picked loads or downloads. Other songs being downloaded have waves in the same colors.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.19/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="4usgTb0sUnHt1WJ47GJSu6QD4UbEZJPQPGwpQxQGQBRhJomAlSstPoOdoK/UIpjpjG33dTYioqFc3/MytRPpBw==" length="6593454"></enclosure>
+      <description sparkle:format="plain-text">- artist play button
+- make book getters into an interface
+- Add task run: the server and Mac app in one command
+- Add the Internet Archive as a book source, with or without Soulseek</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.20/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="MiXooFmydB+50sryzLteBVw2mTPuKN2DG0NKMYVumCjSe3dmOQNKz+DSShu8IOo6eXOj4tNmxXdiREKoLUiWCw==" length="6596303"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JOHcM4BVSnGZaHTOHQdjjGFlgoKkceWL7PiSqEZC9y4ES6w2k6Y6YWO7sio7dZgYv/xuQipeK9xcBpgJDOFKAg==
-length: 1638
+edSignature: H553scyJq7dO0K8YiQvqZs5tYXFmSP80xALqOAVmKPsU/nYssVi+8kqEiSQcYv902keOYSEzdhIN/5PqFtrBDg==
+length: 1430
 -->
