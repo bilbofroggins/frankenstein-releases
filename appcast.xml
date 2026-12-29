@@ -5,19 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.20</title>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
+      <title>0.1.21</title>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- artist play button
-- make book getters into an interface
-- Add task run: the server and Mac app in one command
-- Add the Internet Archive as a book source, with or without Soulseek</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.20/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="MiXooFmydB+50sryzLteBVw2mTPuKN2DG0NKMYVumCjSe3dmOQNKz+DSShu8IOo6eXOj4tNmxXdiREKoLUiWCw==" length="6596303"></enclosure>
+      <description sparkle:format="plain-text">- drag and drop</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.21/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="9kWoSwavYw0XeMf6f7z/eVd6UJH4kRaUeLFJdjEQQN3NdlN2EoDX1Rqc1aN/wbkDGkawNDH7O5RgG+gr5H3TBA==" length="6690702"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: H553scyJq7dO0K8YiQvqZs5tYXFmSP80xALqOAVmKPsU/nYssVi+8kqEiSQcYv902keOYSEzdhIN/5PqFtrBDg==
-length: 1430
+edSignature: WMKvU4D+g0ngdZkJyqLYNorqGikJh/KbgLcjG7wRbuX0riAj7/Rxe7scVVrYBs058yPEF/nhoH0YgynK0yIdBA==
+length: 1263
 -->
