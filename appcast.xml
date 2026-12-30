@@ -5,16 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.24</title>
-      <sparkle:version>23</sparkle:version>
-      <sparkle:shortVersionString>0.1.24</sparkle:shortVersionString>
+      <title>0.1.25</title>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- iPhone: more space between the buttons on a book's page, so it's easier to tap the right one.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.24/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="ODbmEk783BFM4rGELwg0dmmlKCCtEO8pWWkLxfXcvHodtmtSJdn33oj0P6kak/3jJA6XzzIvkmAEGZXQhQAUCw==" length="6804623"></enclosure>
+      <description sparkle:format="plain-text">- iPhone: playing downloaded songs, books and podcasts with the app in the background uses less than half the processor time it did, and contacts the server far less often. That should help the battery.
+- iPhone: other devices get your place in a book or podcast every 5 minutes while you listen, and right away when you pause, jump or stop.
+- Songs you listen to while the server can't be reached now count as played once it's back.
+- Your place in a book or podcast is saved when playback pauses by itself, such as when you unplug headphones.
+- Downloaded songs no longer show a bitrate next to Original in the quality menu.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.25/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="UIFTcCLM8LVbb/xJhgSy1i4rABweqJ3L+lurK566KUFJSF03gwO2sBFQTqqlWi0zGjdqefNbS3nP76maiRNCAw==" length="6817999"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6AxhBFBa9jKk1YfZhKVbgyXV3Gx6DlwDrC2gv2pEYwRo7m652/gd5HNe/Ooe/WkgxGPryYt7f60d9SwMsCH+AA==
-length: 1343
+edSignature: VEyOe7wFMOiJPXXOuRo5pTHFhXkVd9k8YDuKeaZM1M12d6F/xf1H8jB7DrRE83FpwwKP0bOZdoAh+T5eWZp9Bg==
+length: 1874
 -->
