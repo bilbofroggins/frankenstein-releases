@@ -5,18 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.26</title>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
+      <title>0.1.27</title>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.1.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- Download your whole music library by right-clicking All Tracks on Mac or pressing and holding All Songs on iPhone, then choosing Download. New songs download automatically. Removing this download keeps songs saved by other downloaded playlists.
-- Downloaded music, books and podcast episodes are available even when the server can't be reached. You can open them straight from Downloads without waiting for a connection.
-- Selecting a book in Downloads opens its page. Choose Play or Resume when you're ready to listen. Your listening progress syncs when you reconnect.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.26/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="NdIyhryGyI1jveZqridiVMGY82PxhgxWQ+47Clkszd4V3edXlgag1VZbVbvqOPQF4kH2uJQdkcuzRC6mIvrgCg==" length="6852398"></enclosure>
+      <description sparkle:format="plain-text">- Mac: If playback is already paused, Frankenstein now ignores a second pause command. This helps prevent a crash that could happen after closing and reopening a MacBook.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.27/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="2OQK/yMWOyp7NGKyIfni5+gFBgOK5EDSA8n2VsAqClaJD7AFYeombrepnmtVuutr3nj+/FKv3v1SCx809oQPCA==" length="6857005"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WNetXIw7+yppX12VZy1m4ohibbCJSBgeYjh7nrszrAeBPtZfZ5c8HsaOeZsp6xazwDTd6OMmQbmUiKsL/CZ2AQ==
-length: 1819
+edSignature: MHN/ModjCijrQQvCt4sRpq8pwGyLT55dcD27rfO8EzdT6ZLc8Cr3tZgXJecIlFAic60JZwmlhW0SMdv90GOZDw==
+length: 1418
 -->
