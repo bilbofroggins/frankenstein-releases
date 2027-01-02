@@ -5,20 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Frankenstein</title>
     <sparkle:bundleIdentifier>com.bilbofroggins.frankensteinmusic</sparkle:bundleIdentifier>
     <item>
-      <title>0.1.25</title>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
+      <title>0.1.26</title>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <fm:minimumServer>0.1.0</fm:minimumServer>
-      <description sparkle:format="plain-text">- iPhone: playing downloaded songs, books and podcasts with the app in the background uses less than half the processor time it did, and contacts the server far less often. That should help the battery.
-- iPhone: other devices get your place in a book or podcast every 5 minutes while you listen, and right away when you pause, jump or stop.
-- Songs you listen to while the server can't be reached now count as played once it's back.
-- Your place in a book or podcast is saved when playback pauses by itself, such as when you unplug headphones.
-- Downloaded songs no longer show a bitrate next to Original in the quality menu.</description>
-      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.25/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="UIFTcCLM8LVbb/xJhgSy1i4rABweqJ3L+lurK566KUFJSF03gwO2sBFQTqqlWi0zGjdqefNbS3nP76maiRNCAw==" length="6817999"></enclosure>
+      <description sparkle:format="plain-text">- Download your whole music library by right-clicking All Tracks on Mac or pressing and holding All Songs on iPhone, then choosing Download. New songs download automatically. Removing this download keeps songs saved by other downloaded playlists.
+- Downloaded music, books and podcast episodes are available even when the server can't be reached. You can open them straight from Downloads without waiting for a connection.
+- Selecting a book in Downloads opens its page. Choose Play or Resume when you're ready to listen. Your listening progress syncs when you reconnect.</description>
+      <enclosure url="https://github.com/bilbofroggins/frankenstein-releases/releases/download/v0.1.26/FrankensteinMusic.zip" type="application/octet-stream" sparkle:edSignature="NdIyhryGyI1jveZqridiVMGY82PxhgxWQ+47Clkszd4V3edXlgag1VZbVbvqOPQF4kH2uJQdkcuzRC6mIvrgCg==" length="6852398"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VEyOe7wFMOiJPXXOuRo5pTHFhXkVd9k8YDuKeaZM1M12d6F/xf1H8jB7DrRE83FpwwKP0bOZdoAh+T5eWZp9Bg==
-length: 1874
+edSignature: WNetXIw7+yppX12VZy1m4ohibbCJSBgeYjh7nrszrAeBPtZfZ5c8HsaOeZsp6xazwDTd6OMmQbmUiKsL/CZ2AQ==
+length: 1819
 -->
